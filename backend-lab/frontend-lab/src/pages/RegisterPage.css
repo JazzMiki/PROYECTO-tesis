@@ -1,0 +1,27 @@
+.register-background {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: 'Poppins', sans-serif;
+  background-image: url('https://cdn.pixabay.com/photo/2016/11/18/16/39/laboratory-1838138_1280.jpg');
+  background-size: cover;
+  background-position: center;
+}
+ 
+.register-card {
+  background: white;
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  width: 100%;
+  max-width: 450px;
+}
+ 
+.register-title {
+  font-weight: 600;
+  font-size: 1.6rem;
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #2c3e50;
+}
